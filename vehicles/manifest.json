@@ -1,0 +1,22 @@
+{
+  "format": "glTF 2.0 GLB",
+  "quality": "Low-poly starter/blockout geometry; not photorealistic production models.",
+  "models": [
+    {
+      "file": "vehicles/City_Sedan.glb",
+      "cdn": "https://cdn.jsdelivr.net/gh/shohidul914545881-cmd/3d-object@main/vehicles/City_Sedan.glb"
+    },
+    {
+      "file": "vehicles/Urban_SUV.glb",
+      "cdn": "https://cdn.jsdelivr.net/gh/shohidul914545881-cmd/3d-object@main/vehicles/Urban_SUV.glb"
+    },
+    {
+      "file": "vehicles/Sport_Coupe.glb",
+      "cdn": "https://cdn.jsdelivr.net/gh/shohidul914545881-cmd/3d-object@main/vehicles/Sport_Coupe.glb"
+    },
+    {
+      "file": "vehicles/Utility_Pickup.glb",
+      "cdn": "https://cdn.jsdelivr.net/gh/shohidul914545881-cmd/3d-object@main/vehicles/Utility_Pickup.glb"
+    }
+  ]
+}
